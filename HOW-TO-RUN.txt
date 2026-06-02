@@ -1,0 +1,31 @@
+EMBEDDED SYSTEMS LAB — React Router website
+Jonas Staus, David Rosales & Zaid Eisa
+
+=== HOW TO RUN IT ===
+1. Unzip this folder somewhere easy (e.g. Documents).
+2. Open the folder "my-react-router-app" in VS Code (File > Open Folder).
+3. Open the terminal in VS Code (Terminal > New Terminal).
+4. Type:   npm install        (wait until it finishes, ~1 min)
+5. Type:   npm run dev
+6. Open your browser at:  http://localhost:5173
+   -> Your website is running.
+
+To stop the server: click the terminal and press  Ctrl + C
+
+=== WHERE THINGS ARE (for editing) ===
+app/routes/home.tsx     -> the home page (names, About us, interactive part)
+app/data.ts             -> all 4 project texts, components, and Arduino code
+app/components/         -> Nav bar + the shared project page layout
+app/app.css             -> all the colours and styling
+public/assets/          -> the photos and videos
+
+=== PUTTING IT ON GITHUB (the cloud) ===
+1. Make a free account at github.com
+2. Create a new PUBLIC repository (same name is fine).
+3. In the VS Code terminal, run these one by one:
+     git add .
+     git commit -m "my embedded systems website"
+     git branch -M main
+     git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPO.git
+     git push -u origin main
+   (Replace the URL with your repo's URL from GitHub.)
